@@ -1,0 +1,57 @@
+body {
+    font-family: Comic sans ms, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 10px;
+    background-color: #FFD3B6;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+section {
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project {
+    width: 280px; 
+    height: 160px;
+    border: 2px solid #ccc;
+    padding: 15px; 
+    text-align: center;
+    background-color: #FFE5D0;
+    border-radius: 12px; 
+
+    display: flex;
+    align-items: centre;
+    justify-content: centre;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+#bio, #work {
+    background-color: #FFD3B6;
+    padding: 15px;
+}
+
+footer {
+    background-color: #FFD3B6;
+    text-align: center;
+    padding: 10px;
+}
